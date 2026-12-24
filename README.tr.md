@@ -14,7 +14,7 @@ Araçlar ve masaüstü uygulamaları için geliştirdiğim React bileşenleri. B
 <hr>
 
 <p align="center">
-  <a href="https://github.com/aisa4digit/coral"><img src="assets/coral.webp" width="100%" alt="San Francisco gün batımı temalı Coral ve örnek veriler"></a>
+  <a href="https://github.com/aisa4digit/coral"><img src="assets/coral-day.webp" width="100%" alt="Coral örnek verilerle Londra’da gece, Barselona’da gündüz, Lizbon’da gün batımı ve Viyana’da gün doğumu."></a>
 </p>
 <h3 align="center"><a href="https://github.com/aisa4digit/coral">Coral</a></h3>
 <p align="center">
