@@ -13,7 +13,7 @@ My player profile, with the games I play, my ranks and the gear on my desk.
 
 <br>
 
-<a href="https://github.com/aisa4digit/dapple-ui"><img src="assets/dapple.webp" width="100%" alt="Dapple UI logo over a lime dither pattern"></a>
+<a href="https://github.com/aisa4digit/dapple-ui"><img src="assets/dapple-ui-cover.webp" width="100%" alt="Dapple UI logo over a lime dither pattern"></a>
 
 ### [Dapple UI](https://github.com/aisa4digit/dapple-ui)
 

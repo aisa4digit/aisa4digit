@@ -13,7 +13,7 @@ Oynadığım oyunları, rütbelerimi ve kullandığım ekipmanları bir araya ge
 
 <br>
 
-<a href="https://github.com/aisa4digit/dapple-ui"><img src="assets/dapple.webp" width="100%" alt="Limon yeşili piksel deseni üzerinde Dapple UI logosu"></a>
+<a href="https://github.com/aisa4digit/dapple-ui"><img src="assets/dapple-ui-cover.webp" width="100%" alt="Limon yeşili piksel deseni üzerinde Dapple UI logosu"></a>
 
 ### [Dapple UI](https://github.com/aisa4digit/dapple-ui)
 
