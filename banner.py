@@ -3,7 +3,7 @@ at 3f1f5bb23a58d29ad1b42b3e4334fc320a7f0c03.
 """
 from pathlib import Path
 from math import sin
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 root = Path(__file__).resolve().parent
 ui = root.parent / "dapple-ui"
@@ -42,10 +42,6 @@ for y in range(93):
             ink = "#8ac12a" if corner > t else "#557425"
             draw.rectangle((8*x,8*y,8*x+7,8*y+7),fill=ink)
 
-def label(text, size, y, weight, color, stroke=0):
-    font = ImageFont.truetype(str(ui / f"src/assets/fonts/Inter-{weight}.ttf"), size)
-    draw.text((80,y), text, font=font, anchor="lt", fill=color, stroke_width=stroke)
-
 # Render the actual TitleBar typography at high device resolution.
 from io import BytesIO
 from playwright.sync_api import sync_playwright
@@ -58,7 +54,7 @@ with sync_playwright() as runtime:
     <link rel="stylesheet" href="{(ui / 'src/components/navigation.module.css').as_uri()}">
     <style>
     body {{margin:0;display:grid;justify-items:center;text-rendering:optimizeLegibility}}
-    .brand {{margin-top:20px;min-width:0;padding:0}}
+    .brand {{margin-top:25px;min-width:0;padding:0}}
     </style></head><body><div class="brand"><svg width="20" height="20" viewBox="0 0 5 5">
     {(ui / 'public/mark.svg').read_text().split('<path fill="#101112"')[-1].split('/>',1)[1]}
     <span>dapple ui</span></div></body></html>""")
@@ -67,21 +63,4 @@ with sync_playwright() as runtime:
     overlay = Image.open(BytesIO(page.screenshot(omit_background=True))).convert("RGBA")
     canvas.paste(overlay, (0,0), overlay)
     browser.close()
-
-font = ImageFont.truetype(str(ui / "src/assets/fonts/Inter-Medium.ttf"), 48)
-draw.text((870,485), "React elements with living dither.", font=font, anchor="mt", fill="#d0d3d9")
 canvas.save(root / "assets/dapple-ui-cover.webp", lossless=True, method=6)
-
-# Vial profile, cropped above the cookie and sign-up overlays.
-from PIL import ImageFilter, ImageEnhance
-shot = Image.open(root / "assets/aisa.webp").convert("RGB")
-canvas = shot.crop((180,70,2520,620)).resize(canvas.size).filter(ImageFilter.GaussianBlur(70))
-canvas = ImageEnhance.Brightness(canvas).enhance(.32)
-draw = ImageDraw.Draw(canvas)
-canvas.paste(shot.resize((1195,625), Image.Resampling.LANCZOS), (675,115))
-icon = shot.crop((44,28,76,84)).convert("L").resize((54,94), Image.Resampling.LANCZOS)
-icon = icon.point(lambda v: max(0,v-10))
-canvas.paste("white", (80,139,134,233), icon)
-label("vial.social", 110, 264, "SemiBold", "#f5f6f7", 2)
-label("@aisa", 42, 411, "Medium", "#dedede")
-canvas.save(root / "assets/vial.webp", lossless=True, method=6)
