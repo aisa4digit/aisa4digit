@@ -1,7 +1,7 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
 <h1 align="center">Hi, I'm Sabri</h1>
-<p align="center"><img src="assets/mail.svg" width="16" height="12" alt="">&nbsp; <a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
+<p align="center">mailto:<a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
 
 <br>
 
