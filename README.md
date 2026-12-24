@@ -11,5 +11,16 @@ I built these React components for tools and desktop apps. They pair keyboard co
 <sub>React · TypeScript · CSS Modules · Canvas</sub>
 </p>
 
+<br>
+
+<p align="center">
+  <a href="https://github.com/aisa4digit/coral-panel"><img src="assets/coral-live.webp" width="100%" alt="Coral Panel at sunset in San Francisco, with sample data"></a>
+</p>
+<h3 align="center"><a href="https://github.com/aisa4digit/coral-panel">Coral Panel</a></h3>
+<p align="center">
+I turned a spare Debian laptop into a dashboard I can control from Windows. This sunset layout uses sample data for the weather, music, calendar, server and GitHub activity.<br>
+<sub>Electron · JavaScript · WebGL · Debian</sub>
+</p>
+
 <hr>
 <p align="center">mailto:<a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
