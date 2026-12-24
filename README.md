@@ -14,11 +14,11 @@ I built these React components for tools and desktop apps. They pair keyboard co
 <hr>
 
 <p align="center">
-  <a href="https://github.com/aisa4digit/coral-panel"><img src="assets/coral-sunset.webp" width="100%" alt="Coral Panel at sunset in San Francisco, with sample data"></a>
+  <a href="https://github.com/aisa4digit/coral"><img src="assets/coral.webp" width="100%" alt="Coral at sunset in San Francisco, with sample data"></a>
 </p>
-<h3 align="center"><a href="https://github.com/aisa4digit/coral-panel">Coral Panel</a></h3>
+<h3 align="center"><a href="https://github.com/aisa4digit/coral">Coral</a></h3>
 <p align="center">
-I turned a spare Debian laptop into a dashboard I can control from Windows. This sunset layout uses sample data for the weather, music, calendar, server and GitHub activity.<br>
+Coral is a home server management panel for Debian. I use it to monitor resources, check services and control my laptop from Windows.<br>
 <sub>Electron · JavaScript · WebGL · Debian</sub>
 </p>
 
