@@ -1,8 +1,5 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<hr>
-<p align="center">mailto:<a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
-
 <br>
 
 <p align="center">
@@ -13,3 +10,6 @@
 Araçlar ve masaüstü uygulamaları için geliştirdiğim React bileşenleri. Bileşenleri klavyeyle kullanabiliyorsun. Hareketli piksel desenlerini 8×8 Bayer matrisiyle çiziyorum.<br>
 <sub>React · TypeScript · CSS Modules · Canvas</sub>
 </p>
+
+<hr>
+<p align="center">mailto:<a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
