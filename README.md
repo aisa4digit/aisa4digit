@@ -11,10 +11,10 @@ I built these React components for tools and desktop apps. They pair keyboard co
 <sub>React · TypeScript · CSS Modules · Canvas</sub>
 </p>
 
-<br>
+<hr>
 
 <p align="center">
-  <a href="https://github.com/aisa4digit/coral-panel"><img src="assets/coral-live.webp" width="100%" alt="Coral Panel at sunset in San Francisco, with sample data"></a>
+  <a href="https://github.com/aisa4digit/coral-panel"><img src="assets/coral-sunset.webp" width="100%" alt="Coral Panel at sunset in San Francisco, with sample data"></a>
 </p>
 <h3 align="center"><a href="https://github.com/aisa4digit/coral-panel">Coral Panel</a></h3>
 <p align="center">
