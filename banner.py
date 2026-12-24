@@ -26,11 +26,12 @@ def wave(top, depth, color):
                 draw.rectangle((x,y,x+3,y+3), fill=color)
 
 wave(lambda x: 950 - .65*x + 45*sin(x/120), 145, "#648924")
-shot = Image.open(ui / "screenshots/dropdown-1100.png").convert("RGB")
-draw.rectangle((639,99,1740,526), fill="#424545")
-canvas.paste(shot.crop((0,0,1100,425)), (640,100))
-wave(lambda x: 541 + 65*sin(x/150) + .078*x, 165, "#567a21")
-wave(lambda x: 585 + 64*sin(x/151-1.65) + .036*x, 157, lime)
+shot = Image.open(root / "assets/aisa.webp").convert("RGB")
+shot = shot.resize((1100,537), Image.Resampling.LANCZOS)
+draw.rectangle((639,67,1740,606), fill="#424545")
+canvas.paste(shot, (640,68))
+wave(lambda x: 572 + 40*sin(x/150) + .065*x, 165, "#567a21")
+wave(lambda x: 622 + 53*sin(x/151-1.65) + .045*x, 157, lime)
 
 # Pixel grid from public/mark.svg.
 for y, row in enumerate(("11111","11110","11101","11010","10100")):
@@ -45,4 +46,4 @@ def label(text, size, y, weight, color, stroke=0):
 
 label("Dapple UI", 110, 244, "SemiBold", "#f5f6f7", 2)
 label("React elements with living dither.", 31, 385, "Medium", "#c7c9cb")
-canvas.save(root / "assets/dapple-banner.webp", lossless=True, method=6)
+canvas.save(root / "assets/dapple-aisa.webp", lossless=True, method=6)
