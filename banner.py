@@ -1,4 +1,4 @@
-"""Run with Python and Pillow alongside a checkout of aisa4digit/dapple-ui
+"""Run with Python, Pillow, Playwright and Edge alongside a checkout of aisa4digit/dapple-ui
 at 3f1f5bb23a58d29ad1b42b3e4334fc320a7f0c03.
 """
 from pathlib import Path
@@ -42,23 +42,34 @@ for y in range(93):
             ink = "#8ac12a" if corner > t else "#557425"
             draw.rectangle((8*x,8*y,8*x+7,8*y+7),fill=ink)
 
-# Keep the mark and wordmark together on one optical centerline.
-for y, row in enumerate(("11111","11110","11101","11010","10100")):
-    for x, cell in enumerate(row):
-        if cell == "1":
-            a,b = 365+x*32, 244+y*32
-            draw.rectangle((a,b,a+31,b+31), fill=lime)
-
 def label(text, size, y, weight, color, stroke=0):
     font = ImageFont.truetype(str(ui / f"src/assets/fonts/Inter-{weight}.ttf"), size)
     draw.text((80,y), text, font=font, anchor="lt", fill=color, stroke_width=stroke)
 
-def centered(text, size, y, weight, color, x, stroke=0):
-    font = ImageFont.truetype(str(ui / f"src/assets/fonts/Inter-{weight}.ttf"), size)
-    draw.text((x,y), text, font=font, anchor="mt", fill=color, stroke_width=stroke)
+# Render the actual TitleBar typography at high device resolution.
+from io import BytesIO
+from playwright.sync_api import sync_playwright
+with sync_playwright() as runtime:
+    browser = runtime.chromium.launch(channel="msedge")
+    page = browser.new_page(viewport={"width": 174, "height": 74}, device_scale_factor=10)
+    page.goto((ui / "index.html").as_uri())
+    page.set_content(f"""<!doctype html><html><head>
+    <link rel="stylesheet" href="{(ui / 'src/styles/tokens.css').as_uri()}">
+    <link rel="stylesheet" href="{(ui / 'src/components/navigation.module.css').as_uri()}">
+    <style>
+    body {{margin:0;display:grid;justify-items:center;text-rendering:optimizeLegibility}}
+    .brand {{margin-top:20px;min-width:0;padding:0}}
+    </style></head><body><div class="brand"><svg width="20" height="20" viewBox="0 0 5 5">
+    {(ui / 'public/mark.svg').read_text().split('<path fill="#101112"')[-1].split('/>',1)[1]}
+    <span>dapple ui</span></div></body></html>""")
+    page.evaluate("document.fonts.ready")
+    assert page.evaluate("document.fonts.check('600 17px Inter') && document.fonts.size >= 3")
+    overlay = Image.open(BytesIO(page.screenshot(omit_background=True))).convert("RGBA")
+    canvas.paste(overlay, (0,0), overlay)
+    browser.close()
 
-centered("dapple ui", 184, 235, "SemiBold", "#f5f6f7", 975, 4)
-centered("React elements with living dither.", 48, 473, "Medium", "#bfc1c6", 870)
+font = ImageFont.truetype(str(ui / "src/assets/fonts/Inter-Medium.ttf"), 48)
+draw.text((870,485), "React elements with living dither.", font=font, anchor="mt", fill="#d0d3d9")
 canvas.save(root / "assets/dapple-ui-cover.webp", lossless=True, method=6)
 
 # Vial profile, cropped above the cookie and sign-up overlays.
