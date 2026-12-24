@@ -4,7 +4,7 @@
 
 Arayüz tasarlarken köşeleri keskin tutarım, piksellere biraz fazla takılırım. Bir de fareyi bırakınca her işimi klavyeyle halledebilmek isterim.
 
-[![Karbon zemin ve limon yeşili piksel dalgaları üzerinde Dapple UI bileşenleri](assets/dapple-ui.webp)](https://github.com/aisa4digit/dapple-ui)
+[![Karbon zemin ve limon yeşili piksel dalgaları üzerinde Dapple UI bileşenleri](assets/dapple-banner.webp)](https://github.com/aisa4digit/dapple-ui)
 
 ### [Dapple UI ↗](https://github.com/aisa4digit/dapple-ui)
 

@@ -4,7 +4,7 @@
 
 I build interfaces with sharp corners and a soft spot for pixels. I like being able to put the mouse down and keep going.
 
-[![Dapple UI controls on a carbon background with waves of lime pixels](assets/dapple-ui.webp)](https://github.com/aisa4digit/dapple-ui)
+[![Dapple UI controls on a carbon background with waves of lime pixels](assets/dapple-banner.webp)](https://github.com/aisa4digit/dapple-ui)
 
 ### [Dapple UI ↗](https://github.com/aisa4digit/dapple-ui)
 
