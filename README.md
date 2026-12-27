@@ -23,4 +23,15 @@ Coral is a home server management panel for Debian. I use it to monitor resource
 </p>
 
 <hr>
+
+<p align="center">
+  <a href="https://github.com/mertflx/Vizor"><img src="https://github.com/mertflx/Vizor/raw/main/docs/en/vizor.webp" width="100%" alt="Vizor demo showing area selection, markup, redaction and text recognition"></a>
+</p>
+<h3 align="center"><a href="https://github.com/mertflx/Vizor">Vizor</a></h3>
+<p align="center">
+Vizor captures screenshots on Windows. It lets you annotate them, measure in pixels, hide personal details and copy text with OCR.<br>
+<sub>Rust · Windows · OCR</sub>
+</p>
+
+<hr>
 <p align="center">mailto:<a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
