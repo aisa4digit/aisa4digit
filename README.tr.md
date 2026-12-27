@@ -23,4 +23,15 @@ Coral, Debian için geliştirdiğim bir ev sunucusu yönetim paneli. Kaynak kull
 </p>
 
 <hr>
+
+<p align="center">
+  <a href="https://github.com/mertflx/Vizor"><img src="https://github.com/mertflx/Vizor/raw/main/docs/vizor.webp" width="100%" alt="Vizor demosu: alan seçme, işaretleme, kişisel bilgileri gizleme ve metni kopyalama"></a>
+</p>
+<h3 align="center"><a href="https://github.com/mertflx/Vizor">Vizor</a></h3>
+<p align="center">
+Vizor, Windows için bir ekran görüntüsü aracı. Görüntüleri işaretlemeyi, piksel cinsinden ölçüm yapmayı, kişisel bilgileri gizlemeyi ve OCR ile metin kopyalamayı sağlıyor.<br>
+<sub>Rust · Windows · OCR</sub>
+</p>
+
+<hr>
 <p align="center">mailto:<a href="mailto:aisa@vial.social">aisa@vial.social</a></p>
